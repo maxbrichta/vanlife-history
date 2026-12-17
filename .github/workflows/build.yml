@@ -15,7 +15,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  # Rebuilds years.json and labels.json from the workbook and commits them.
+  # Runs on every push, whether or not the site is being served anywhere.
+  data:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -45,17 +47,23 @@ jobs:
             git push
           fi
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-
+  # Pages cannot be configured on a private repo on the free plan, and the
+  # configure step hard-fails when Pages is off. Set the repository variable
+  # DEPLOY_PAGES to true once Pages is enabled, and this job starts running.
   deploy:
-    needs: build
+    needs: data
+    if: ${{ vars.DEPLOY_PAGES == 'true' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main              # pick up the commit the data job just pushed
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
       - id: deployment
         uses: actions/deploy-pages@v4

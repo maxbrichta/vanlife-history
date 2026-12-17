@@ -46,10 +46,18 @@ with `--delete-missing`.
 ## First-time setup
 
 1. Push this repo to GitHub as `Vanlife-History`.
-2. Settings → Pages → Source: **GitHub Actions**.
-3. Settings → Actions → General → Workflow permissions: **Read and write**, so the
+2. Settings → Actions → General → Workflow permissions: **Read and write**, so the
    Action can commit the rebuilt JSON.
-4. Push any change to `main` to trigger the first build.
+3. Push any change to `main`. The `data` job rebuilds and commits the JSON.
+
+The `deploy` job stays switched off until you ask for it, because GitHub Pages
+cannot be configured on a private repo on the free plan and its setup step
+hard-fails when Pages is off. When you are ready to serve the site:
+
+1. Make the repo public, or move to a plan that serves Pages from private repos.
+2. Settings → Pages → Source: **GitHub Actions**.
+3. Settings → Secrets and variables → Actions → Variables → New variable:
+   `DEPLOY_PAGES` = `true`.
 
 ## Editing the site itself
 
