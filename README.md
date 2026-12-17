@@ -50,14 +50,9 @@ with `--delete-missing`.
    Action can commit the rebuilt JSON.
 3. Push any change to `main`. The `data` job rebuilds and commits the JSON.
 
-The `deploy` job stays switched off until you ask for it, because GitHub Pages
-cannot be configured on a private repo on the free plan and its setup step
-hard-fails when Pages is off. When you are ready to serve the site:
-
-1. Make the repo public, or move to a plan that serves Pages from private repos.
-2. Settings → Pages → Source: **GitHub Actions**.
-3. Settings → Secrets and variables → Actions → Variables → New variable:
-   `DEPLOY_PAGES` = `true`.
+The `deploy` job serves `site/` to GitHub Pages. It needs the repo to be public
+(on the free plan) and Settings → Pages → Source set to **GitHub Actions**. The
+custom domain is held in `site/CNAME`, so it survives every redeploy.
 
 ## Editing the site itself
 

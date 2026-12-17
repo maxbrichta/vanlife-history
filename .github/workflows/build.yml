@@ -47,12 +47,10 @@ jobs:
             git push
           fi
 
-  # Pages cannot be configured on a private repo on the free plan, and the
-  # configure step hard-fails when Pages is off. Set the repository variable
-  # DEPLOY_PAGES to true once Pages is enabled, and this job starts running.
+  # Serves site/ to GitHub Pages. Requires Pages enabled with Source set to
+  # GitHub Actions; the configure step hard-fails if it is switched off.
   deploy:
     needs: data
-    if: ${{ vars.DEPLOY_PAGES == 'true' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
