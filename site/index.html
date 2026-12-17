@@ -74,8 +74,14 @@ canvas{image-rendering:pixelated;image-rendering:crisp-edges;display:block;width
 /* museum placard: what that thing by the road actually is */
 .plq{position:absolute;z-index:11;width:min(248px,calc(100vw - 28px));background:#f1ece0;color:#2a2722;
   border:1px solid #8a7f68;box-shadow:0 3px 0 rgba(0,0,0,.34);padding:9px 10px 10px;
+  max-height:min(46vh,300px);overflow-y:auto;overscroll-behavior:contain;
+  touch-action:pan-y;-webkit-overflow-scrolling:touch;
+  scrollbar-width:thin;scrollbar-color:#c8bda4 transparent;
   pointer-events:none;opacity:0;transform:translateY(3px);
   transition:opacity .10s ease,transform .10s ease}
+.plq::-webkit-scrollbar{width:6px}
+.plq::-webkit-scrollbar-track{background:transparent}
+.plq::-webkit-scrollbar-thumb{background:#c8bda4;border:1px solid #b3a88c}
 .plq.on{opacity:1;transform:translateY(0);pointer-events:auto}
 .plq .src{display:block;margin-top:8px;padding-top:7px;border-top:1px solid #d4cab4}
 .plq .src span{display:block;font-family:"Press Start 2P",monospace;font-size:5px;letter-spacing:1.1px;color:#8a7f68;margin-bottom:5px}
@@ -1030,10 +1036,13 @@ function resolveHover(){
   if(touchPin){                       // a tapped object stays until you scroll away
     hit=HOT.find(o=>o.k===touchPin)||null;
     if(!hit) touchPin=null;
+  } else if(overPlq&&hoverKey){
+    // The pointer is on the placard itself, so its sources can be scrolled and
+    // clicked. This cannot live under ptr.on: the canvas fires pointerleave on
+    // the way across, so ptr.on is already false by the time we get here.
+    hit=HOT.find(o=>o.k===hoverKey)||null;
   } else if(ptr.on){
     hit=hitAt(ptr.x,ptr.y);
-    // let the pointer travel onto the placard itself to reach its sources
-    if(!hit&&overPlq&&hoverKey) hit=HOT.find(o=>o.k===hoverKey)||null;
   }
   const el=$('plq');
   if(!hit){ hoverKey=null; el.classList.remove('on'); cv.style.cursor=''; return; }
