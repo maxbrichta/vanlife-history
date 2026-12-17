@@ -11,6 +11,18 @@ Y_COLS = ["year","label","caption","physical","digital","cultural",
           "vehicle","vehicle_colour","billboard_1","billboard_2"]
 O_COLS = ["key","title","period","body","sources","reference","animation_note"]
 
+# Object cards are split across tabs for editing. The tab a row sits in is
+# stored at index 6, so moving a row between tabs is how you recategorise it.
+O_TABS = ["Rigs", "Equipment"]
+RIG_KEYS = {"trailerRig","tenWide","vwSplit","teardrop","econoline","vwBay","conv70",
+            "truckCamper","conv80","van90","vanUser","boxVan","classC","vanagon",
+            "sprinter","sprinter4x4","transit","sprinterBlue","sprinterHi","rivervan"}
+
+def category_of(key, entry=None):
+    if entry is not None and len(entry) > 6 and entry[6]: return entry[6]
+    return "Rigs" if key in RIG_KEYS else "Equipment"
+
+
 def srcs_out(s):  return "\n".join(f"{a} :: {b}" if b else a for a,b in s)
 def srcs_in(t):
     out=[]
@@ -147,11 +159,16 @@ def xlsx_to_years(path, existing):
     return out
 
 def xlsx_to_labels(path, existing):
+    from openpyxl import load_workbook
     out=collections.OrderedDict(existing)
-    for row in _rows(path, "Objects", O_COLS):
-        k=row.get("key","").strip()
-        if not k: continue
-        out[k]=_trim([row.get("title","").strip(), row.get("period","").strip(),
-                row.get("body","").strip(), srcs_in(row.get("sources")),
-                row.get("reference","").strip(), row.get("animation_note","").strip()])
+    names=load_workbook(path, read_only=True).sheetnames
+    for tab in O_TABS:
+        if tab not in names: continue
+        for row in _rows(path, tab, O_COLS):
+            k=row.get("key","").strip()
+            if not k: continue
+            out[k]=[row.get("title","").strip(), row.get("period","").strip(),
+                    row.get("body","").strip(), srcs_in(row.get("sources")),
+                    row.get("reference","").strip(), row.get("animation_note","").strip(),
+                    tab]                       # the tab it was found in wins
     return out

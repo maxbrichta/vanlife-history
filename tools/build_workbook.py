@@ -61,8 +61,11 @@ rows=[
  ("", "page gives me its text, not its pictures. Video, YouTube included, I cannot watch — describe it instead."),
  ("animation_note", "What the motion should do, in your words: 'smoke drifts left', 'blinks every few seconds'."),
  ("", ""),
- ("Objects tab", "The hover cards on roadside objects. 'key' matches a sprite name. Rows for objects not currently"),
- ("", "placed are kept on purpose — re-adding the object restores its card."),
+ ("Rigs / Equipment", "The hover cards on roadside objects, split in two. 'key' matches a sprite name. Rows for"),
+ ("", "objects not currently placed are kept on purpose — re-adding the object restores its card."),
+ ("", "Move a row between the two tabs to recategorise it; the tab it sits in is what sticks."),
+ ("", "Equipment also holds signage, media and figures (the headstone, the hashtag, Bob Wells),"),
+ ("", "which are not hardware. Ask and they can be split into a third tab."),
 ]
 for r,(a,b) in enumerate(rows,1):
     rm.cell(r,1,a).font = HEAD if (a.isupper() and a) else ARIAL
@@ -102,10 +105,15 @@ sheet("Years", S.Y_COLS, [7,20,42,38,38,38,78,46,24,11,8,14,15,13,13],
       {"caption","physical","digital","cultural","full_entry","sources"}, ydata)
 
 # ── objects ───────────────────────────────────────────────────────────────
-odata=[[k, v[0], v[1], v[2], S.srcs_out(v[3]),
-        v[4] if len(v)>4 else "", v[5] if len(v)>5 else ""] for k,v in labels.items()]
-sheet("Objects", S.O_COLS, [18,30,12,68,38,44,42],
-      {"title","body","sources","reference","animation_note"}, odata)
+def orow(k,v):
+    return [k, v[0], v[1], v[2], S.srcs_out(v[3]),
+            v[4] if len(v)>4 else "", v[5] if len(v)>5 else ""]
+
+for tab in S.O_TABS:
+    rows=[orow(k,v) for k,v in labels.items() if S.category_of(k,v)==tab]
+    sheet(tab, S.O_COLS, [18,30,12,68,38,44,42],
+          {"title","body","sources","reference","animation_note"}, rows)
+    print(f"  {tab}: {len(rows)} rows")
 
 wb.save("van-life-timeline-source.xlsx")
-print("years tab:", len(ydata), "rows | objects tab:", len(odata), "rows")
+print("years tab:", len(ydata), "rows")
