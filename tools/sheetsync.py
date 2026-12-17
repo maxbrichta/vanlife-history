@@ -167,8 +167,13 @@ def xlsx_to_labels(path, existing):
         for row in _rows(path, tab, O_COLS):
             k=row.get("key","").strip()
             if not k: continue
-            out[k]=[row.get("title","").strip(), row.get("period","").strip(),
-                    row.get("body","").strip(), srcs_in(row.get("sources")),
-                    row.get("reference","").strip(), row.get("animation_note","").strip(),
-                    tab]                       # the tab it was found in wins
+            e=[row.get("title","").strip(), row.get("period","").strip(),
+               row.get("body","").strip(), srcs_in(row.get("sources")),
+               row.get("reference","").strip(), row.get("animation_note","").strip(),
+               tab]                            # the tab it was found in wins
+            # Only keep the tail that carries something. A category the default
+            # classification already produces is noise in the published file.
+            if e[6] == ("Rigs" if k in RIG_KEYS else "Equipment"): e.pop()
+            while len(e) > 4 and not e[-1]: e.pop()
+            out[k]=e
     return out
