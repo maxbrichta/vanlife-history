@@ -1,0 +1,61 @@
+name: Build and deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: pip install openpyxl
+
+      # The workbook is the source of truth for prose. Archive rows and props
+      # beyond the vehicle are merged in from the committed JSON, so a sync
+      # can never drop them.
+      - name: Rebuild site data from the workbook
+        working-directory: site
+        run: python3 ../tools/sync_from_workbook.py ../source/van-life-timeline-source.xlsx
+
+      - name: Commit the rebuilt data
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- site/years.json site/labels.json; then
+            echo "No change to site data."
+          else
+            git add site/years.json site/labels.json
+            git commit -m "Rebuild site data from workbook"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

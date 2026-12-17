@@ -1,0 +1,2076 @@
+[
+ {
+  "year": 2026,
+  "label": "the rent",
+  "sky": [
+   "#171a33",
+   "#232a4d",
+   "#2f5a63"
+  ],
+  "gnd": "#3d3a33",
+  "night": true,
+  "cap": "Subscription prices step up, and the spot databases settle under a shrinking number of owners.",
+  "phys": [
+   "Factory camper trim on high-roof extended vans",
+   "400Ah lithium iron phosphate as a drop-in norm",
+   "Flat dish rated for use in motion"
+  ],
+  "digi": [
+   "iOverlander monthly prices rise ~50% on 1 Jan; annual unchanged",
+   "Campendium and Roadtrippers on separate plans under one owner (May)"
+  ],
+  "cult": [
+   "“Nomad” drifts from necessity back toward lifestyle"
+  ],
+  "bb": [
+   "ROAD",
+   "PASS"
+  ],
+  "props": [
+   [
+    "sprinterHi",
+    -112,
+    "#eceae2"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "The increase that landed on 1 January 2026 applied only to new monthly subscriptions, at roughly fifty per cent, and left annual prices alone. It is a minor event, which is the point: the enclosure had already happened in 2024, and what 2026 records is the ordinary upward drift of a subscription that is now simply how the thing is paid for.",
+   "Consolidation is the other half of the year. Campendium, bought by Roadpass Digital in August 2021, now sits beside Roadtrippers under one owner, on separate plans since May 2026. The databases vandwellers depend on to find a place to sleep are concentrating, and iOverlander — independent, and billing its users directly rather than selling position in its own listings — took the other road out of the same problem."
+  ],
+  "src": [
+   [
+    "iOverlander — subscription prices and updates",
+    "https://ioverlander.com/whats_coming"
+   ],
+   [
+    "Campendium acquisition, 4 August 2021 — PitchBook",
+    "https://pitchbook.com/profiles/company/471143-08"
+   ],
+   [
+    "Campendium, Roadtrippers and Roadpass Digital — Boondock or Bust",
+    "https://boondockorbust.com/boondocking-guide/the-best-apps-for-finding-free-campsites/"
+   ]
+  ]
+ },
+ {
+  "year": 2024,
+  "label": "the paywall",
+  "sky": [
+   "#192038",
+   "#2b3a58",
+   "#48737c"
+  ],
+  "gnd": "#3b3a34",
+  "cap": "A volunteer, donation-funded spot database rebuilds itself as a subscription business.",
+  "phys": [],
+  "digi": [
+   "iOverlander 2 ships on a new stack, mid-2024",
+   "Subscription tiers replace donations; monthly plans from 14 Aug",
+   "Free tier kept, carrying ads",
+   "The Legacy app is switched off, 30 April 2025"
+  ],
+  "cult": [
+   "The project stops describing itself as a nonprofit",
+   "Volunteers become paid staff",
+   "Contributors read the rebuild as enclosure"
+  ],
+  "bb": [
+   "PAYWALL",
+   "$59.99"
+  ],
+  "props": [
+   [
+    "promaster",
+    -112,
+    "#8d99a6"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "In mid-2024 iOverlander shipped a ground-up rebuild and, with it, subscription tiers. The app had until then been free, run almost entirely by volunteers and funded by donations, with its founders Sam Christiansen and Jessica Mans personally covering the shortfall until 2020. The stated reason for the rebuild was not that donations had stopped covering hosting. The original app ran on technology that had been deprecated and could not be updated — roughly a decade of accumulated debt — and the project judged it beyond what donations and a volunteer team could carry. The Legacy app was switched off on 30 April 2025.",
+   "The money and the labour changed together. Donations were no longer solicited and the requests came off the site; anyone who had given $50 or more was handed a subscription. The volunteers became paid staff, and the team stopped calling the project a nonprofit, noting that it had never been a registered 501(c)(3) but had run on a nonprofit model. Pro settled at $59.99 a year, Unlimited at $99.99, with a free tier that carries ads. For people who had filed spots for a decade on the understanding that the thing was a commons, this read as enclosure, and the app reviews and forums filled up accordingly.",
+   "What makes this the sharpest case on the timeline is the constraint the project put on itself. Its own rule is that no place in the database may be given preferential treatment for iOverlander's financial gain — an RV park cannot buy position — and it concedes that protecting the record this way removes most of the obvious ways to raise money. Having refused the listing-fee and advertiser routes precisely because they corrupt the thing being sold, the only payer left was the user: “Overlanders are paying the subscription fees, not advertisers, not campgrounds, not investors.”",
+   "That is the commons problem in its specific form here. The value is the contributions — accumulated for free, in the past, by people who have mostly moved on. The cost is infrastructure: recurring, in the present, and owed by whoever is still holding it. Nothing inside the system routes one to the other, and every route that does not charge the user degrades the record itself. Every platform on this timeline eventually meets that ledger; what differs is the answer each one gives."
+  ],
+  "src": [
+   [
+    "iOverlander — the project's own account of the change",
+    "https://ioverlander.com/whats_coming"
+   ],
+   [
+    "iOverlander 2.0 debuts with major updates — Expedition Portal",
+    "https://expeditionportal.com/ioverlander-2-0-debuts-with-major-updates/"
+   ],
+   [
+    "iOverlander's pivot and the cost of community-driven tech — Here and There",
+    "https://www.hereandthere.club/p/ioverlanders-pivot-shows-the-cost-of-community-driven-tech"
+   ],
+   [
+    "iOverlander — our story",
+    "https://ioverlander.com/about"
+   ],
+   [
+    "iOverlander — donations and pre-2020 funding",
+    "https://app.ioverlander.com/donate"
+   ],
+   [
+    "iOverlander — subscription tiers and prices",
+    "https://ioverlander.com/subscriptions"
+   ]
+  ]
+ },
+ {
+  "year": 2022,
+  "label": "the dish",
+  "sky": [
+   "#1b2740",
+   "#2f4a63",
+   "#5a7f8a"
+  ],
+  "gnd": "#3f3f38",
+  "cap": "Satellite internet decouples remote work from cellular coverage.",
+  "phys": [
+   "Flat High Performance dish enables use in motion (Dec)",
+   "Power draw falls enough to run off a van battery bank"
+  ],
+  "digi": [
+   "Starlink for RVs launches 23 May, parked use only",
+   "100,000+ subscribers within six months",
+   "Rebranded Starlink Roam, March 2023"
+  ],
+  "cult": [
+   "The booster-and-coverage-map expertise economy collapses",
+   "Remote work normalises the full-time rig"
+  ],
+  "bb": [
+   "ORBIT",
+   "ONLINE"
+  ],
+  "props": [
+   [
+    "sprinterBlue",
+    -112,
+    "#2f6fb5"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "Starlink for RVs launched on 23 May 2022, usable only while parked, and passed 100,000 subscribers inside six months. In-motion service followed that autumn on the Flat High Performance dish, shipping from December. In March 2023 the product was folded into a general roaming tier — $150 a month regional, $200 global. Musk had already said publicly that the RV name was wrong, that it was simply Starlink with roaming, which is itself a useful artifact: the vehicle framing was a wrapper on a capability with no vehicle-specific content at all.",
+   "For two decades the limit on remote work from a vehicle had been the carrier map, and the whole apparatus of boosters, reseller plans and coverage apps existed to squeeze signal out of its edges. Satellite dissolved that constraint, and with it much of the expertise economy built around it."
+  ],
+  "src": [
+   [
+    "Starlink for RVs launch — ISPreview",
+    "https://www.ispreview.co.uk/index.php/2022/05/starlink-for-rvs-product-launched-on-leo-satellite-broadband-service.html"
+   ],
+   [
+    "Starlink for RVs becomes Roam — Mobile Internet Resource Center",
+    "https://www.rvmobileinternet.com/starlink-for-rvs-is-now-starlink-roam/"
+   ],
+   [
+    "Starlink comes to RVs — RCR Wireless",
+    "https://www.rcrwireless.com/20221101/network-infrastructure/first-boats-then-planes-now-starlink-comes-to-rvs"
+   ]
+  ]
+ },
+ {
+  "year": 2020,
+  "label": "the surge",
+  "sky": [
+   "#3e4a5e",
+   "#6b7385",
+   "#a8a79e"
+  ],
+  "gnd": "#55524a",
+  "cap": "A pandemic turns the van from a subculture into the RV industry’s growth story.",
+  "phys": [
+   "Class B camper van shipments up 125% year on year (Nov)",
+   "Total RV shipments 430,412, up 6% despite a two-month shutdown",
+   "Conversion shops proliferate into a visible sector"
+  ],
+  "digi": [
+   "Yahoo Groups removed from the web entirely, 15 December",
+   "Remote-work tooling makes the rig an office"
+  ],
+  "cult": [
+   "Nomadland premieres at Venice and takes the Golden Lion (Sept)",
+   "Walmart overnight parking falls to ~58% of stores",
+   "Hotel aversion rebrands the vehicle as safety"
+  ],
+  "bb": [
+   "NOMADLAND",
+   "DEC 2020"
+  ],
+  "props": [
+   [
+    "transit",
+    -112,
+    "#2f5d7a"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "The RV industry shut its Elkhart plants for two months in spring 2020 and still finished the year at 430,412 shipments, up 6% on 2019. In November, Class B camper van shipments rose 125% year on year — faster than any other category. The following year the association projected 533,000 units, a 24% jump and 6% above the standing record of roughly 505,000 set in 2017.",
+   "Chloé Zhao’s adaptation of Nomadland arrived in the same window, casting Linda May, Charlene Swankie and Bob Wells as themselves alongside Frances McDormand. It premiered at Venice on 11 September, won the Golden Lion, had a one-week streaming release on 4 December, and took Best Picture, Director and Actress the following April. A book about downward mobility among older Americans became the most widely circulated representation of vehicle dwelling ever made — and, simultaneously, promotional material for the lifestyle it documented. The gap between Bruder’s reporting and the #vanlife feed is the central tension of the field, and this is the moment both became legible to the same audience.",
+   "Less visibly, the other end was closing. Walmart overnight parking — a tradition running back to Sam Walton — had been available at about 78% of stores in 2010; by 2020 it was closer to 58%, as local ordinances and store managers withdrew it."
+  ],
+  "src": [
+   [
+    "2020 RV shipments — RV Industry Association",
+    "https://www.rvia.org/reports-trends/rv-shipment-reports/2020-12/2020-rv-shipments-surpass-2019-6-december-shipments-best-record"
+   ],
+   [
+    "Walmart was a haven for RV parking — CNN",
+    "https://www.cnn.com/2020/07/31/business/walmart-rv-overnight-parking/index.html"
+   ],
+   [
+    "Nomadland — NYT review",
+    "https://www.nytimes.com/2017/11/17/books/review/nomadland-jessica-bruder.html"
+   ]
+  ],
+  "bbArt": "sunset"
+ },
+ {
+  "year": 2019,
+  "label": "the deletion",
+  "sky": [
+   "#4a5668",
+   "#7d8694",
+   "#b2b4ae"
+  ],
+  "gnd": "#5e5a4c",
+  "cap": "Two decades of the movement’s own primary sources are deleted in eight weeks.",
+  "phys": [
+   "Homes on Wheels Alliance begins converting donated vehicles"
+  ],
+  "digi": [
+   "Yahoo announces deletion of all Groups content, 16 October",
+   "Uploads disabled 28 October; content gone 14 December",
+   "Archive Team scrapes what it can; private groups largely lost"
+  ],
+  "cult": [
+   "HOWA takes over running the RTRs",
+   "Wells begins the Caravans programme"
+  ],
+  "bb": [
+   "404",
+   "GONE"
+  ],
+  "props": [
+   [
+    "sprinter",
+    -112,
+    "#8f949b"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "On 16 October 2019 Yahoo announced that all content ever posted to Yahoo Groups would be deleted. Uploads were disabled on 28 October; everything became unavailable on 14 December, with a download window extended to 31 January 2020. One estimate puts the scale at over ten million groups spanning two decades. Archive Team and volunteers scraped what they could; private groups were largely unrecoverable.",
+   "For this project it is the single most consequential event in the record. The VanDwellers group — founded 2002, around 8,000 members — held the practical knowledge base of vehicle dwelling in the years before YouTube, and it is gone. What survives is a successor list on groups.io, partial Wayback captures, and quotation inside blog posts. Any claim this site makes about 2002 to 2010 is therefore built on secondary and fragmentary evidence. That is a finding, not a caveat."
+  ],
+  "src": [
+   [
+    "Yahoo Groups — Wikipedia",
+    "https://en.wikipedia.org/wiki/Yahoo_Groups"
+   ],
+   [
+    "Yahoo Groups archiving project — Archive Team",
+    "https://wiki.archiveteam.org/index.php/Yahoogroups"
+   ],
+   [
+    "Internet historians mourn the loss — NPR",
+    "https://www.npr.org/2019/12/09/786469397/internet-historians-mourn-loss-of-cultural-record-as-yahoo-deletes-group-archive"
+   ]
+  ],
+  "arch": [
+   {
+    "name": "VanDwellersOriginal (groups.io)",
+    "url": "https://groups.io/g/VanDwellersOriginal",
+    "kind": "listserv",
+    "status": "live",
+    "note": "The successor list, created when Yahoo deleted the original. The name was taken, hence the rename.",
+    "caps": 3,
+    "first": "2019-11-22",
+    "last": "2021-01-25",
+    "wb": "https://web.archive.org/web/*/https://groups.io/g/VanDwellersOriginal"
+   },
+   {
+    "name": "Archive Team: Yahoogroups",
+    "url": "https://wiki.archiveteam.org/index.php/Yahoogroups",
+    "kind": "archive",
+    "status": "live",
+    "note": "What volunteers managed to scrape before the deletion. Private groups were largely unrecoverable.",
+    "caps": 5,
+    "first": "2021-05-17",
+    "last": "2024-12-20",
+    "wb": "https://web.archive.org/web/*/https://wiki.archiveteam.org/index.php/Yahoogroups"
+   }
+  ]
+ },
+ {
+  "year": 2018,
+  "label": "turnkey and charity",
+  "sky": [
+   "#5e6a7a",
+   "#8e95a0",
+   "#c0bfb6"
+  ],
+  "gnd": "#65604f",
+  "cap": "The movement acquires a charitable arm and a luxury manufacturing tier in the same year.",
+  "phys": [
+   "Storyteller Overland launches in Birmingham, November",
+   "Turnkey adventure vans replace the self-build for buyers who can pay"
+  ],
+  "digi": [
+   "Harvest Hosts acquired by a stock-footage founder (May)",
+   "The Vanlife App ships, later rebranding as too niche"
+  ],
+  "cult": [
+   "Homes on Wheels Alliance incorporates, August",
+   "First Women’s Rubber Tramp Rendezvous"
+  ],
+  "bb": [
+   "TURNKEY",
+   "$200K"
+  ],
+  "props": [
+   [
+    "sprinter",
+    -112,
+    "#3f434c"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "Bob Wells and Suanne Carlson established a 501(c)(3) that converts donated vehicles into dwellings and awards them to people on the edge of homelessness, alongside an emergency fund for vehicle repairs. Between 2019 and 2021 it awarded sixteen homes on wheels. Read it as the movement’s answer to its own ideology: the claim that vehicle dwelling is a considered choice rather than a failure gets harder to sustain at scale, and the response is a charity supplying vehicles to people who have no other option.",
+   "In the same months the other end of the market hardened. Storyteller Overland launched in Birmingham in November 2018 with more than $3 million in capital, selling turnkey Sprinter-based adventure vans — explicitly so buyers would not spend their nights and weekends figuring out how to build their own. And Don and Kim Greene’s farm-stay network, started in 2009 as a passion project, was bought by the founder of a stock-footage company. Mutual-aid and club forms becoming acquisition targets for subscription operators is the general movement; this is the year it is most visible."
+  ],
+  "src": [
+   [
+    "Homes on Wheels Alliance — Wikipedia",
+    "https://en.wikipedia.org/wiki/Homes_on_Wheels_Alliance"
+   ],
+   [
+    "Storyteller Overland — RV PRO",
+    "https://rv-pro.com/features/out-of-this-world-class-bs/"
+   ],
+   [
+    "Harvest Hosts — Wikipedia",
+    "https://en.wikipedia.org/wiki/Harvest_Hosts"
+   ]
+  ]
+ },
+ {
+  "year": 2017,
+  "label": "peak hashtag",
+  "sky": [
+   "#7a5a74",
+   "#c4703f",
+   "#efc08a"
+  ],
+  "gnd": "#6b5438",
+  "cap": "The movement gets its critical text, its reported book, and its first factory-built 4x4 van.",
+  "phys": [
+   "Winnebago Revel: first manufactured Sprinter 4x4 in North America",
+   "From roughly $134,799 — the van as a priced product",
+   "RV shipments peak at ~505,000, a record until 2021"
+  ],
+  "digi": [
+   "Instagram volume for the tag passes two million posts"
+  ],
+  "cult": [
+   "Rachel Monroe, “#Vanlife, the Bohemian Social-Media Movement”",
+   "Jessica Bruder, Nomadland, published September",
+   "Huntington’s Van Life: Your Home on the Road, October"
+  ],
+  "bb": [
+   "SEEN ON",
+   "THE IG"
+  ],
+  "props": [
+   [
+    "sprinter4x4",
+    -112,
+    "#6e7a5a"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "Rachel Monroe’s New Yorker piece followed a couple with around 156,000 Instagram followers as they worked the road for brand partnerships and subsidised repairs, and set the critical vocabulary the field still uses: a trend born out of the recession, appealing because it is cheap and because settling down is foreclosed. Her reporting supplies the detail that matters most — the photographs are not candid, and her subjects are not travellers who post. They are producers whose dwelling is a set.",
+   "Jessica Bruder’s Nomadland, grown out of a 2014 Harper’s piece, arrived in the same year and pointed the other way: older Americans who moved into vehicles after 2008 and follow seasonal work. Its account of how people enter the life matters for this timeline — Linda May learns about van dwelling through Wells’s CheapRVLiving.com. The blog is the recruitment infrastructure, and the book documents it functioning as such.",
+   "And the industry answered. Winnebago introduced the Revel in the autumn, the first manufactured Mercedes Sprinter 4x4 in North America, from about $134,799. What had been a self-build culture now had a factory price."
+  ],
+  "src": [
+   [
+    "#Vanlife, the Bohemian Social-Media Movement — The New Yorker",
+    "http://www.newyorker.com/magazine/2017/04/24/vanlife-the-bohemian-social-media-movement"
+   ],
+   [
+    "Monroe interview — Marketplace",
+    "https://www.marketplace.org/2017/05/02/life/real-story-behind-all-those-vanlife-photos-internet"
+   ],
+   [
+    "Winnebago Revel first look",
+    "https://www.winnebago.com/lifestyle/winnebagolife/showroom/first-look-the-revel"
+   ],
+   [
+    "Nomadland — NYT review",
+    "https://www.nytimes.com/2017/11/17/books/review/nomadland-jessica-bruder.html"
+   ]
+  ],
+  "arch": [
+   {
+    "name": "FarOutRide",
+    "url": "https://faroutride.com/",
+    "kind": "blog",
+    "status": "live",
+    "note": "Isabelle and Antoine sold their house in 2017 and documented the build to engineering standards — costs, weights, 3D models.",
+    "caps": 101,
+    "first": "2016-06-22",
+    "last": "2026-11-16",
+    "wb": "https://web.archive.org/web/*/https://faroutride.com/"
+   }
+  ]
+ },
+ {
+  "year": 2015,
+  "label": "the platform year",
+  "sky": [
+   "#1e3a4e",
+   "#36627a",
+   "#7fa8a8"
+  ],
+  "gnd": "#4a4a42",
+  "cap": "The rig becomes cheap to electrify and possible to monetise, within eighteen months.",
+  "phys": [
+   "Battle Born opens to the public: drop-in LiFePO4 (2014)",
+   "Renogy kits put rooftop solar within a weekend’s work",
+   "DC-DC charging and compressor fridges become standard fit"
+  ],
+  "digi": [
+   "Campendium launches, 27 January",
+   "Outdoorsy founded in Austin: 10% renter, 15% owner",
+   "iOverlander spreads as the default global spot database",
+   "Mobile Internet Resource Center founded (2014)"
+  ],
+  "cult": [
+   "CheapRVliving moves to YouTube; advice leaves text for video",
+   "Workamping reframed as content as much as labour",
+   "A death during a police confrontation at the Cottonwood, Arizona Walmart ends overnight parking there, March"
+  ],
+  "bb": [
+   "BOOK",
+   "NOW"
+  ],
+  "props": [
+   [
+    "sprinter",
+    -112,
+    "#e4e0d4"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "Three things happened close enough together to read as one event. Dragonfly Energy, founded in Nevada in 2013, opened its Battle Born consumer brand to the public in 2014: lithium iron phosphate shaped and terminated as a drop-in replacement for a lead-acid battery, so no rewiring and no expertise were required. Renogy, founded in 2010 out of a student project at Louisiana State University, was selling pre-combined solar kits direct to consumers. Between them, the two halves of an off-grid electrical system became consumer products.",
+   "Then the marketplaces. Campendium launched on 27 January 2015, built by full-time RVers, and its own launch release named the problem exactly: the information existed, but it was scattered across blogs, forums and desktop websites and nobody had consolidated it into something usable from a phone. That sentence is the platformization thesis in the participants’ own words. Forum culture produced the knowledge; the platforms harvested, reorganised and metered it. Campendium was acquired by Togo Group in 2021."
+  ],
+  "src": [
+   [
+    "Campendium launch release, 27 Jan 2015",
+    "https://campendium.com/blog/campendium-launches-brings-camping-into-information-age/"
+   ],
+   [
+    "Battle Born Batteries — company FAQ",
+    "https://battlebornbatteries.com/faq-about-battle-born-batteries"
+   ],
+   [
+    "Mobile Internet Resource Center — tenth anniversary",
+    "https://www.rvmobileinternet.com/mobile-internet-resource-center-tenth-anniversary-retrospective/"
+   ],
+   [
+    "Outdoorsy co-founders — TechCrunch",
+    "https://techcrunch.com/2021/07/16/outdoorsy-co-founders/"
+   ],
+   [
+    "Renogy — about",
+    "https://www.renogy.com/pages/about-us"
+   ],
+   [
+    "Jessica Bruder, Nomadland (W. W. Norton, 2017), ch. 4",
+    null
+   ]
+  ],
+  "arch": [
+   {
+    "name": "Mobile Internet Resource Center",
+    "url": "https://www.rvmobileinternet.com/",
+    "kind": "member resource",
+    "status": "live",
+    "note": "Founded 2014. The best-documented record of the mobile-internet era, sold by subscription to the community it came from.",
+    "caps": 138,
+    "first": "2006-03-02",
+    "last": "2026-11-05",
+    "wb": "https://web.archive.org/web/*/https://www.rvmobileinternet.com/"
+   },
+   {
+    "name": "Gnomad Home",
+    "url": "https://gnomadhome.com/",
+    "kind": "blog",
+    "status": "live",
+    "note": "John Serbell and Jayme. Build guides that became the default reference for DIY electrical.",
+    "caps": 83,
+    "first": "2016-10-27",
+    "last": "2025-10-14",
+    "wb": "https://web.archive.org/web/*/https://gnomadhome.com/"
+   },
+   {
+    "name": "RV Daily Report",
+    "url": "https://rvdailyreport.com/",
+    "kind": "trade",
+    "status": "unverified",
+    "note": "Industry trade site. Its editor's response to the Cottonwood shooting — that a few people had ruined a good deal for everyone — marks the split between the RV industry's customers and the people using parking lots as housing."
+   }
+  ]
+ },
+ {
+  "year": 2013,
+  "label": "camping becomes a marketplace",
+  "sky": [
+   "#2a4a5e",
+   "#4f7f8e",
+   "#a8c0b8"
+  ],
+  "gnd": "#55523f",
+  "cap": "Three companies founded in one year turn “where can I sleep tonight?” into a transaction.",
+  "phys": [
+   "Public campsite supply stays flat while demand climbs",
+   "Private land becomes bookable inventory"
+  ],
+  "digi": [
+   "Hipcamp founded; site live June",
+   "The Dyrt founded — a review layer over existing campgrounds",
+   "RVshare founded in Akron: peer-to-peer rental",
+   "RV Sue begins carrying ads, clearing more than $1,000 a month by year's end"
+  ],
+  "cult": [
+   "The Airbnb template is applied to the outdoors",
+   "Bob Wells's forum passes 4,500 registered members",
+   "Blog income becomes a published figure, and a source of friction between bloggers"
+  ],
+  "bb": [
+   "YOUR",
+   "LAND"
+  ],
+  "props": [
+   [
+    "classC",
+    -112,
+    "#d8d2c0"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "Hipcamp, founded by Alyssa Ravasio with the site live in June, listed private land for camping — an Airbnb-shaped answer to a supply problem, since demand was growing while public campsite supply was flat. The Dyrt built a review layer over existing campgrounds. RVshare did peer-to-peer rental two years before Outdoorsy.",
+   "Together they mark the year the question “where can I sleep tonight?” became a transaction rather than a forum post. It is worth holding this against 1984, when the answer was a tent in the desert and a 14-day federal limit, and against 2002, when it was a digest email from a mailing list."
+  ],
+  "src": [
+   [
+    "Hipcamp business breakdown — Contrary Research",
+    "https://research.contrary.com/company/hipcamp"
+   ],
+   [
+    "Hipcamp — Inc. profile",
+    "https://www.inc.com/profile/hipcamp"
+   ],
+   [
+    "Jessica Bruder, Nomadland (W. W. Norton, 2017), ch. 4",
+    null
+   ]
+  ],
+  "arch": [
+   {
+    "name": "Vandog Traveller",
+    "url": "https://vandogtraveller.com/about/",
+    "kind": "blog",
+    "status": "live",
+    "note": "Mike quit his job in October 2013 to convert an LDV Convoy. Running since; one of the first full build-documentation blogs, and written before he had heard the word vanlife.",
+    "caps": 106,
+    "first": "2014-01-29",
+    "last": "2026-06-15",
+    "wb": "https://web.archive.org/web/*/https://vandogtraveller.com/about/"
+   },
+   {
+    "name": "ProMaster Forum",
+    "url": "https://www.promasterforum.com/",
+    "kind": "forum",
+    "status": "live",
+    "note": "Running since 2012. The ProMaster counterpart to Sprinter-Source.",
+    "caps": 20000,
+    "capsFloor": true,
+    "first": "2013-01-18",
+    "last": null,
+    "wb": "https://web.archive.org/web/*/https://www.promasterforum.com/"
+   },
+   {
+    "name": "freecampsites.net",
+    "url": "https://freecampsites.net",
+    "kind": "directory",
+    "status": "live",
+    "note": "Crowdsourced free-camping database. Carries no founding date anywhere on the site — only a current copyright line.",
+    "caps": 187,
+    "first": "2008-12-25",
+    "last": "2026-11-30",
+    "wb": "https://web.archive.org/web/*/https://freecampsites.net"
+   },
+   {
+    "name": "Jimbo's Journeys",
+    "url": "https://jimbosjourneys.com/",
+    "kind": "blog",
+    "status": "unverified",
+    "note": "Jim Melvin, a former Lowe's appliance salesman who left California in a 1992 Lazy Daze after concluding he could never afford to retire there, citing Tioga George as his reason. Camp hosting, groundskeeping, stadium kitchens and Amazon CamperForce — the hardest job he had had. Linda May found Amazon through him and put his name down for the $50 referral."
+   }
+  ]
+ },
+ {
+  "year": 2011,
+  "label": "the hashtag",
+  "sky": [
+   "#8a4a6e",
+   "#d9743f",
+   "#f2c08a"
+  ],
+  "gnd": "#6b4a33",
+  "cap": "A photo project names the thing, and an online readership becomes an annual gathering.",
+  "phys": [
+   "Boxy 1980s four-wheel-drive wagons with pop-tops become the look",
+   "One 100W panel and a deep-cycle bank is a full system"
+  ],
+  "digi": [
+   "Instagram supplies the indexing scheme",
+   "r/vandwellers already a year old and growing"
+  ],
+  "cult": [
+   "Foster Huntington posts #vanlife, semi-ironically, in November",
+   "First Rubber Tramp Rendezvous at Quartzsite, January",
+   "About sixty rigs attend in 2013; about five hundred by 2017",
+   "“Home is where you park it” enters the vocabulary"
+  ],
+  "bb": [
+   "VAN",
+   "LIFE"
+  ],
+  "props": [
+   [
+    "vanagon",
+    -112,
+    "#d9b45c"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "Foster Huntington left a design job at Ralph Lauren and a New York apartment in July 2011 and moved into a 1987 Volkswagen T3 Syncro. That November he posted that he was starting a photo project called #vanlife. He has said the tag was a play on Tupac’s thug life, and that he first used it about the van’s constant breakdowns. The irony did not survive: estimates run from roughly 2 million posts in 2017 to 11.7 million by the end of 2021.",
+   "The mechanism is the thing. The hashtag is not a description of a practice — it is the indexing scheme that let dispersed, hypermobile people constitute themselves as a visible community, and that made them addressable by brands.",
+   "In the same January, on BLM land at Quartzsite, Bob Wells convened the first Rubber Tramp Rendezvous — a boot camp rather than a festival, with seminars on solar power, work camping, safety and vehicle maintenance. An online readership converted into an annual physical assembly, in a place chosen because federal land permits fourteen-day dispersed camping at no cost. The forum acquired a body and a geography."
+  ],
+  "src": [
+   [
+    "#vanlife — TIME",
+    "https://time.com/hashtag-van-life-people-live-in-vans"
+   ],
+   [
+    "Huntington on inventing #vanlife — The Inertia",
+    "https://www.theinertia.com/surf/foster-huntingtons-new-book-is-a-collection-of-van-lifers-stories-that-continue-to-inspire-him/"
+   ],
+   [
+    "Rubber Tramp Rendezvous FAQs — Homes on Wheels Alliance",
+    "https://homesonwheelsalliance.org/rtr-faq/"
+   ],
+   [
+    "At the Rubber Tramp Rendezvous — NPR",
+    "https://www.npr.org/sections/the-picture-show/2026/01/26/nx-s1-5676339/rubber-tramp-rendezvous"
+   ],
+   [
+    "Jessica Bruder, Nomadland (W. W. Norton, 2017), ch. 4",
+    null
+   ]
+  ],
+  "arch": [
+   {
+    "name": "A Restless Transplant",
+    "url": "https://www.arestlesstransplant.com/",
+    "kind": "blog",
+    "status": "unverified",
+    "note": "Foster Huntington's blog, the original vehicle for the #vanlife images. Status needs a live check.",
+    "caps": 155,
+    "first": "2009-02-14",
+    "last": "2026-11-21",
+    "wb": "https://web.archive.org/web/*/https://www.arestlesstransplant.com/"
+   },
+   {
+    "name": "Suanne Online",
+    "url": "http://suanneonline.blogspot.com/",
+    "kind": "blog",
+    "status": "dormant",
+    "note": "First-hand RTR accounts. Established the 2011 founding date for this project. The author later co-founded Homes on Wheels Alliance.",
+    "caps": 79,
+    "first": "2011-05-11",
+    "last": "2026-01-01",
+    "wb": "https://web.archive.org/web/*/http://suanneonline.blogspot.com/"
+   },
+   {
+    "name": "twokniveskatie",
+    "url": "http://twokniveskatie.blogspot.com/",
+    "kind": "blog",
+    "status": "dormant",
+    "note": "Documents the get-together layer around the Yahoo groups.",
+    "caps": 69,
+    "first": "2011-11-03",
+    "last": "2026-05-13",
+    "wb": "https://web.archive.org/web/*/http://twokniveskatie.blogspot.com/"
+   },
+   {
+    "name": "Gypsy Cool",
+    "url": "http://gypsycool.com/",
+    "kind": "blog",
+    "status": "dormant",
+    "note": "Source for the VanDwellers 2002 founding date and its membership figure.",
+    "caps": 57,
+    "first": "2013-03-14",
+    "last": "2025-08-14",
+    "wb": "https://web.archive.org/web/*/http://gypsycool.com/"
+   },
+   {
+    "name": "RV Sue & Her Canine Crew",
+    "url": "https://rvsueandcrew.com/",
+    "kind": "blog",
+    "status": "dormant",
+    "note": "Susan Rogers, a retired Georgia maths teacher, posting daily from an '05 Chevy Express towing a 17-foot Casita, and crediting Tioga George with getting her on the road. In 2012 the blog helped reunite a veteran living in a pickup camper with his lost dog. Split across two domains, which destroyed it — see the note on the .net address."
+   },
+   {
+    "name": "rvsueandcrew.net",
+    "url": null,
+    "kind": "blog",
+    "status": "deleted",
+    "note": "Where RV Sue moved after May 2013. The .com is frozen at that date and still tells readers that current posts are at the .net; the .net is now a domain-parking page offering a support link. The archive's own signpost points at nothing, which is how a live blog becomes unreachable without a single 404."
+   },
+   {
+    "name": "Hobo Stripper",
+    "url": null,
+    "kind": "blog",
+    "status": "deleted",
+    "note": "Tara Burns, travelling between clubs in a '98 Chevy Astro with a border collie, writing about the work and about vehicle maintenance in the same voice. One of the earliest blogs to treat the van as a condition of labour rather than of leisure. In the ebook edition of Nomadland the endnote for it gives RV Sue's address instead — the citation had decayed before the archive could use it."
+   }
+  ]
+ },
+ {
+  "year": 2010,
+  "label": "the forum moves",
+  "sky": [
+   "#6a5a7a",
+   "#a0708a",
+   "#e0b092"
+  ],
+  "gnd": "#60503c",
+  "cap": "Vehicle-dwelling talk leaves the mailing list for a public, indexed, archived platform.",
+  "phys": [
+   "Renogy founded; direct-to-consumer solar kits",
+   "Walmart overnight parking still available at ~78% of stores"
+  ],
+  "digi": [
+   "r/vandwellers created, 11 April",
+   "A member of the Yahoo group starts the “VanDwellers: Live in Your Van” Facebook group",
+   "AllStays maps businesses that permit overnight parking, and sells a Walmart app",
+   "Instagram launches in October",
+   "Threaded, searchable, publicly indexed — and not deletable by one owner"
+  ],
+  "cult": [
+   "Advice culture becomes visible to outsiders for the first time",
+   "The Facebook group's FAQ addresses asking the group for money directly",
+   "One conversation now runs across a listserv, a subreddit and a social platform at once"
+  ],
+  "bb": [
+   "NOW ON",
+   "REDDIT"
+  ],
+  "props": [
+   [
+    "vanagon",
+    -112,
+    "#5f8fa8"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "The forum function migrated from listservs to Reddit — threaded, publicly indexed, searchable, and not owned by anyone who would delete it. r/vandwellers now reports roughly three million subscribers, and its self-description has stayed pointedly practical: tips for living in your van, car or truck, no mechanical advice.",
+   "Set it against the Yahoo group it succeeded: same genre, same function, utterly different archival fate. The 2019 deletion erased one and left the other intact, which is why this site can quote 2012 Reddit threads and cannot quote 2002 listserv threads at all. Platform choice, made for convenience, turned out to decide what survives as history.",
+   "Renogy was founded the same year, and Walmart overnight parking was still available at about 78% of stores — a figure that would fall to roughly 58% within a decade."
+  ],
+  "src": [
+   [
+    "r/vandwellers",
+    "https://www.reddit.com/r/vandwellers/"
+   ],
+   [
+    "Renogy — about",
+    "https://www.renogy.com/pages/about-us"
+   ],
+   [
+    "Walmart RV parking — CNN",
+    "https://www.cnn.com/2020/07/31/business/walmart-rv-overnight-parking/index.html"
+   ],
+   [
+    "Jessica Bruder, Nomadland (W. W. Norton, 2017), ch. 4",
+    null
+   ]
+  ],
+  "arch": [
+   {
+    "name": "r/vandwellers",
+    "url": "https://www.reddit.com/r/vandwellers/",
+    "kind": "subreddit",
+    "status": "live",
+    "note": "Created 11 April 2010; around three million subscribers. Same genre as the Yahoo group, opposite archival fate.",
+    "caps": 20000,
+    "capsFloor": true,
+    "first": "2013-06-13",
+    "last": null,
+    "wb": "https://web.archive.org/web/*/https://www.reddit.com/r/vandwellers/"
+   },
+   {
+    "name": "Expedition Portal",
+    "url": "https://expeditionportal.com/",
+    "kind": "forum",
+    "status": "live",
+    "note": "Overlanding rather than vandwelling — adjacent, older, and technically deeper on vehicles.",
+    "caps": 20000,
+    "capsFloor": true,
+    "first": "2005-05-22",
+    "last": null,
+    "wb": "https://web.archive.org/web/*/https://expeditionportal.com/"
+   },
+   {
+    "name": "VanDwellers: Live in Your Van (Facebook)",
+    "url": "https://www.facebook.com/groups/Vandwellers/",
+    "kind": "group",
+    "status": "unverified",
+    "note": "Started in 2010 by a member of the Yahoo group, carrying the same mission statement. Its FAQ confronted what a mutual-aid network does when members are broke, warning against becoming a cyber-begging den while declining to forbid the asking. Inside a walled platform: not crawlable, and lost if the group or the account goes."
+   },
+   {
+    "name": "AllStays",
+    "url": "https://www.allstays.com/",
+    "kind": "directory",
+    "status": "unverified",
+    "note": "Database of businesses permitting overnight parking — truck stops, casinos, Cabela's, Cracker Barrel — plus a paid Walmart Overnight Parking Locator app. Entries carry dated user reports going back years. Bruder reads the red and yellow W icons as a descendant of hobo signs: place-based knowledge, chalked for the next person."
+   }
+  ]
+ },
+ {
+  "year": 2008,
+  "label": "the squeeze",
+  "sky": [
+   "#4a4a52",
+   "#74737a",
+   "#a8a59c"
+  ],
+  "gnd": "#56513f",
+  "cap": "The collapse supplies the population, and Amazon builds a labour pipeline to meet it.",
+  "phys": [
+   "Warehouse campgrounds become seasonal infrastructure",
+   "Older vehicles become housing stock by default"
+  ],
+  "digi": [
+   "CheapRVLiving traffic climbs sharply as the economy falls"
+  ],
+  "cult": [
+   "Amazon pilots CamperForce at Coffeyville, Kansas",
+   "Vehicle dwelling shifts from subculture to labour supply"
+  ],
+  "bb": [
+   "HIRING",
+   "SEASON"
+  ],
+  "props": [
+   [
+    "classC",
+    -112,
+    "#b5a88c"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "As the economy collapsed, Amazon found it could not staff a warehouse from the local population and started recruiting workers who arrived in their own vehicles and lived in a nearby campground for the peak season. The Coffeyville pilot succeeded and spread: roughly 2,000 workers by 2014, thirteen sites in eight states by 2020, twenty-six sites in fourteen states in 2021. The programme has since been discontinued.",
+   "This is the hinge between mobility as subculture and mobility as a labour supply. The vehicle is simultaneously the worker’s dwelling and the employer’s recruitment radius — housing cost shifted onto the workforce and reframed as adventure, in Amazon’s own words as seasonal warehouse jobs that keep your adventure going.",
+   "Wells has said the same thing from the other side: he started the website in 2005, and in 2008 when the economy collapsed it exploded, because people were losing their jobs and their homes and had nowhere to go."
+  ],
+  "src": [
+   [
+    "Amazon CamperForce — CNBC",
+    "https://www.cnbc.com/2021/12/23/inside-the-growing-amazon-camperforce-program-featured-in-nomadland.html"
+   ],
+   [
+    "In the Prime of Their Lives — Vice",
+    "https://www.vice.com/en/article/in-the-prime-of-their-lives-0000544-v2n1/"
+   ],
+   [
+    "Providing Homes on Wheels — Pahrump Valley Times",
+    "https://pvtimes.com/?p=77633"
+   ]
+  ],
+  "arch": [
+   {
+    "name": "Van Living Forum",
+    "url": "https://vanlivingforum.com/",
+    "kind": "forum",
+    "status": "live",
+    "note": "Successor to Wells's cheaprvlivingforum.com. Carries threads that reference the Yahoo group as a live resource — a record of the loss.",
+    "caps": 0
+   }
+  ]
+ },
+ {
+  "year": 2005,
+  "label": "the blog",
+  "sky": [
+   "#5a6b7a",
+   "#8a99a3",
+   "#bfc4c0"
+  ],
+  "gnd": "#6e6a55",
+  "cap": "A how-to site appears, and so does the platform that will eventually carry it.",
+  "phys": [
+   "Full-size American vans at the bottom of the used market"
+  ],
+  "digi": [
+   "CheapRVLiving.com founded",
+   "A separate blog at cheaprvlivingblog.com carries the posts Bruder cites from 2012",
+   "YouTube founded in February — the channel comes ten years later"
+  ],
+  "cult": [
+   "Vandwelling framed as conscientious objection, not failure",
+   "Boondocking distinguished from stealth parking: off-grid in the wild versus hidden in a city"
+  ],
+  "bb": [
+   "CHEAP",
+   "RV"
+  ],
+  "props": [
+   [
+    "van90",
+    -112,
+    "#8a8578"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "Bob Wells, by then a decade into living in a van himself, built the site after seeing a mother and her three children sleeping in a car in the cold. It is a how-to: where to park inconspicuously, how to find seasonal work, how to live on very little.",
+   "The framing Bruder later records from him is the ideological core of the whole movement — that vandwellers are conscientious objectors from a broken, corrupting social order rather than people who failed at housing. Every later aesthetic and commercial layer is built on that inversion, including the ones that sell it back."
+  ],
+  "src": [
+   [
+    "Bob Wells — Wikipedia",
+    "https://en.wikipedia.org/wiki/Bob_Wells_(vandweller)"
+   ],
+   [
+    "CheapRVLiving",
+    "https://www.cheaprvliving.com"
+   ],
+   [
+    "Seeking refuge on the open road — NPR",
+    "https://www.npr.org/2021/02/23/970726684/seeking-refuge-on-the-open-road"
+   ],
+   [
+    "Jessica Bruder, Nomadland (W. W. Norton, 2017), ch. 4",
+    null
+   ]
+  ],
+  "arch": [
+   {
+    "name": "CheapRVLiving.com",
+    "url": "https://www.cheaprvliving.com",
+    "kind": "blog",
+    "status": "live",
+    "note": "Bob Wells's how-to site, built after seeing a mother and three children sleeping in a car. The recruitment infrastructure of the 2000s.",
+    "caps": 216,
+    "first": "2005-11-30",
+    "last": "2026-10-28",
+    "wb": "https://web.archive.org/web/*/https://www.cheaprvliving.com"
+   },
+   {
+    "name": "Sprinter-Source.com",
+    "url": "https://sprinter-source.com/",
+    "kind": "forum",
+    "status": "live",
+    "note": "Established 21 September 2006. Around 124,000 threads and 1.8 million messages, covering T1N through VS30. The deepest technical archive for the platform the whole conversion industry sits on.",
+    "caps": 20000,
+    "capsFloor": true,
+    "first": "2007-03-21",
+    "last": null,
+    "wb": "https://web.archive.org/web/*/https://sprinter-source.com/"
+   },
+   {
+    "name": "Technomadia",
+    "url": "https://technomadia.com",
+    "kind": "blog",
+    "status": "live",
+    "note": "Chris Dunphy and Cherie Ve Ard. Their connectivity coverage became the Mobile Internet Resource Center in 2014.",
+    "caps": 220,
+    "first": "2007-07-12",
+    "last": "2026-10-01",
+    "wb": "https://web.archive.org/web/*/https://technomadia.com"
+   },
+   {
+    "name": "CheapRVLiving discussion forum",
+    "url": "https://www.cheaprvliving.com/forum/",
+    "kind": "forum",
+    "status": "unverified",
+    "note": "The forum attached to Bob Wells's site. More than 4,500 registered members by late 2013 and over 6,500 within three years. Where the practical questions landed once the Yahoo group's traffic moved on."
+   }
+  ]
+ },
+ {
+  "year": 2003,
+  "label": "never pay rent",
+  "sky": [
+   "#6a7d8c",
+   "#9aa8ac",
+   "#c8c8bc"
+  ],
+  "gnd": "#72705c",
+  "cap": "A cancer survivor in his mid-sixties starts posting daily from a motorhome, and the solitary traveller acquires an audience.",
+  "phys": [
+   "A 27-foot Fleetwood Tioga Arrow, bought when an apartment and food stopped being affordable together",
+   "Rooftop solar and a satellite dish — the first rig in this archive that is also a workstation",
+   "Satellite internet makes daily posting possible away from towns"
+  ],
+  "digi": [
+   "The Adventures of Tioga and George begins",
+   "Roughly seven million visits within a decade",
+   "Google ads on the blog: more than $1,300 in August 2010 alone, published openly"
+  ],
+  "cult": [
+   "“Never pay rent!”",
+   "The equipment is anthropomorphised: Ms. Tioga, Mr. Sunny, Mr. DataStorm",
+   "The template for a generation of boondocking bloggers"
+  ],
+  "props": [
+   [
+    "classC",
+    -112,
+    "#e0dccb"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "bb": [
+   "NEVER PAY",
+   "RENT"
+  ],
+  "long": [
+   "George Lehrer, who posted as Tioga George, moved into a 27-foot Fleetwood Tioga Arrow in his mid-sixties after a cancer diagnosis and the arithmetic of an apartment and food on the same income. He began writing in 2003, often several times a day, and within a decade the blog had been visited something like seven million times. His motto was: never pay rent.",
+   "What makes him the right person to open the blog era is the equipment. The rig carried solar panels and a satellite antenna, and he gave them names — Ms. Tioga for the motorhome, Mr. Sunny for the power system, Mr. DataStorm for the dish, Mr. Chips for the computer. The joke conceals a real argument: the vehicle is a system of components, each of which can fail and be replaced, and the daily blog is itself one of those components. Satellite internet in 2003 was the enabling technology for the whole genre. Without it there is no posting from the desert, and the solitary traveller stays solitary.",
+   "He also published his money, including his advertising revenue — over $1,300 in August 2010 — which set the convention that boondocking bloggers reported income the way they reported mileage. That convention is the seed of everything the archive records later about monetisation: the sponsored build, the affiliate link, the paywalled course. Bruder notes the dissonance directly, with anti-consumerist posts running beside columns of Amazon links.",
+   "The blog is gone. Its domain no longer resolves to it; a request to blog.vagabonders-supreme.net now redirects to an unrelated commercial site. This is the worst kind of link rot for an archive, because it does not return an error. It returns a page."
+  ],
+  "src": [
+   [
+    "Jessica Bruder, Nomadland (W. W. Norton, 2017), ch. 4",
+    null
+   ]
+  ],
+  "arch": [
+   {
+    "name": "The Adventures of Tioga and George",
+    "url": null,
+    "kind": "blog",
+    "status": "deleted",
+    "note": "George Lehrer's blog, from 2003. Roughly seven million visits within a decade and the acknowledged influence on RV Sue, Jimbo's Journeys and the boondocking blog genre generally. The domain blog.vagabonders-supreme.net now 302-redirects to an unrelated commercial site — not a 404 but a takeover, which is harder to detect and worse to cite."
+   }
+  ]
+ },
+ {
+  "year": 2002,
+  "label": "the listserv",
+  "sky": [
+   "#64727e",
+   "#949fa6",
+   "#c4c7c2"
+  ],
+  "gnd": "#6e6a55",
+  "cap": "A forum is rebuilt from a payphone hours before the old one is due to die — the first platform-death migration in this history.",
+  "phys": [
+   "The Sprinter arrives in the US as a Freightliner (2001)",
+   "Dodge B-van production ends — the van you are driving",
+   "FedEx first major buyer at 1,900 units"
+  ],
+  "digi": [
+   "Ghost Dancer creates “Vandwellers: Live in Your Van 2” on 1 January 2002",
+   "Built from a payphone on Highway 41 in Vincennes, Indiana, for thirty-five cents",
+   "A Konexx acoustic coupler clamped to the handset, into a WebTV box, onto a 13-inch Philips TV",
+   "Grows past 8,560 members in the four years after the 2008 crash"
+  ],
+  "cult": [
+   "Vehicle dwelling circulates as practical advice, not aesthetic",
+   "The group describes itself as a tribe, a circle of elders, a cradle for newcomers",
+   "The migration is defensive: the old board's owner had vanished and would not survive the platform change",
+   "Yahoo destroyed the group in 2019; 1,053 Wayback captures of it survive"
+  ],
+  "bb": [
+   "56K",
+   "DIAL UP"
+  ],
+  "props": [
+   [
+    "vanUser",
+    -112
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "The main vandwelling forum exists because one man did not trust a platform migration. Ghost Dancer, an active member of lance5g's abandoned “Live in Your Van” board, had heard that Yahoo was moving its message boards and that groups with absentee owners might not survive the transition. On 1 January 2002 he was parked outside a McDonald's on Highway 41 in Vincennes, Indiana, living in a brown 1989 Ford F150, and he decided to build a replacement before the old one went dark.",
+   "The method is the reason this entry exists. He had no laptop and WiFi was years from being ubiquitous. He used a Konexx acoustic coupler — a device that clamps onto a payphone handset and passes data as sound, a microphone against the earpiece and a speaker against the mouthpiece — running into a WebTV box hung from his CB radio, which fed a thirteen-inch Philips television on the passenger-side floor. He fed thirty-five cents into the payphone, logged into Yahoo and created the group. He called it Freejack style.",
+   "He had also miscalculated the deadline by a few hours, working across time zones, and in the event Yahoo never shut the original down. It did not matter. The members followed him across, the old board filled with spam and sat empty, and “Live in Your Van 2” — later just VanDwellers — became the place, more than doubling after the 2008 crash to over 8,560 people. One blogger called him vandwelling's founding father.",
+   "An earlier version of this entry said no public archive of any of it survives. That was wrong, and the correction is worth keeping visible. Yahoo destroyed the group's contents in the 2019 purge, but the Internet Archive holds 1,053 captures of the group's pages between 28 January 2002 and 26 January 2021. The platform deleted its own record; a third party's copy outlived it. That asymmetry is the argument this whole archive is making, and it was sitting in the capture index the entire time."
+  ],
+  "src": [
+   [
+    "Freightliner to market the Sprinter in the US — Automotive Fleet",
+    "https://www.automotive-fleet.com/articles/freightliner-to-market-mercedes-sprinter-van-in-us-and-canada"
+   ],
+   [
+    "Mercedes-Benz Sprinter — Wikipedia",
+    "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+   ],
+   [
+    "Yahoo Groups — Wikipedia",
+    "https://en.wikipedia.org/wiki/Yahoo_Groups"
+   ],
+   [
+    "Jessica Bruder, Nomadland (W. W. Norton, 2017), ch. 4",
+    null
+   ],
+   [
+    "Archive Team: the Yahoo Groups shutdown",
+    "https://wiki.archiveteam.org/index.php/Yahoo!_Groups"
+   ]
+  ],
+  "arch": [
+   {
+    "name": "VanDwellers (Yahoo Group)",
+    "url": null,
+    "kind": "listserv",
+    "status": "deleted",
+    "note": "Founded 2002, around 8,000 members. Everything posted to it was destroyed in Yahoo's 2019 purge.",
+    "caps": 1053,
+    "first": "2002-01-28",
+    "last": "2021-01-26",
+    "wb": "https://web.archive.org/web/*/http://groups.yahoo.com/group/VanDwellers"
+   },
+   {
+    "name": "VanDwellers_Construction (Yahoo Group)",
+    "url": null,
+    "kind": "listserv",
+    "status": "deleted",
+    "note": "Build-specific offshoot. Also destroyed.",
+    "caps": 35,
+    "first": "2010-05-27",
+    "last": "2010-06-07",
+    "wb": "https://web.archive.org/web/*/http://autos.groups.yahoo.com/group/VanDwellers_Construction"
+   },
+   {
+    "name": "VANDWELLERS_GTG (Yahoo Group)",
+    "url": null,
+    "kind": "listserv",
+    "status": "deleted",
+    "note": "The get-together calendar — the meetup layer. Also destroyed.",
+    "caps": 34,
+    "first": "2012-08-24",
+    "last": "2021-02-23",
+    "wb": "https://web.archive.org/web/*/http://groups.yahoo.com/group/VANDWELLERS_GTG"
+   },
+   {
+    "name": "Class Z RVs (Yahoo Group)",
+    "url": null,
+    "kind": "listserv",
+    "status": "deleted",
+    "note": "A women's group kept deliberately hard to find; a blogger was asked to remove the link to it. Gendered privacy practice, now unrecoverable."
+   }
+  ]
+ },
+ {
+  "year": 2000,
+  "label": "live in your van",
+  "sky": [
+   "#5a6878",
+   "#8c96a0",
+   "#bcbfbc"
+  ],
+  "gnd": "#6e6a55",
+  "cap": "A man calling himself lance5g opens a Yahoo message board, posts once, and never returns.",
+  "phys": [
+   "Full-size American vans at the bottom of the used market",
+   "Nothing in the build is purpose-made: house batteries, coolers, plywood"
+  ],
+  "digi": [
+   "“Live in Your Van” created on Yahoo Groups, November 2000",
+   "The founding post sets the categories: bathing, sleeping, parking, safety, avoiding detection, winter nights",
+   "lance5g never posts again"
+  ],
+  "cult": [
+   "The founding document is a list of problems, not a lifestyle",
+   "Members post as vangypsy and vwtankgirl",
+   "Addressed to the single male, with women noted as an afterthought"
+  ],
+  "props": [
+   [
+    "van90",
+    -112,
+    "#8a8578"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "bb": [
+   "LIVE IN",
+   "YOUR VAN"
+  ],
+  "long": [
+   "The online history of vehicle dwelling has a precise beginning and an absent founder. In November 2000 someone posting as lance5g created a Yahoo message board called “Live in Your Van” and wrote a short introduction offering to teach the technique of living in a van for the purpose of saving money. He listed what the group would cover: bathing, sleeping, parking, going to the bathroom, safety, avoiding detection, interior organisation, winter nights. Then he never posted again. Bruder compares him to the watchmaker god of Enlightenment theology — he built a world, set it going and walked off.",
+   "The founding post is worth reading as a document rather than a curiosity, because of what it is not. There is no aesthetic in it, no freedom, no landscape, no photograph. It is a list of unsolved problems in the order a person actually encounters them, and the last two categories — avoiding detection, winter nights — are the ones that distinguish this from camping. Everything the movement later acquired, including the word for itself, is absent. What exists is a technical agenda.",
+   "It is also addressed, in the original, to a single male, with the observation that a woman could learn as well. That framing is part of the record and is one of the things that changed hardest; the women's groups later in this archive, including one deliberately kept hard to find, are a response to a default set on day one.",
+   "The board grew without its owner, which turned out to matter. When Yahoo moved its message boards to a new platform, groups with absentee owners looked unlikely to survive the transition — and that threat, rather than any disagreement, produced the migration that created the main vandwelling forum on 1 January 2002."
+  ],
+  "src": [
+   [
+    "Jessica Bruder, Nomadland (W. W. Norton, 2017), ch. 4",
+    null
+   ],
+   [
+    "Archive Team: the Yahoo Groups shutdown",
+    "https://wiki.archiveteam.org/index.php/Yahoo!_Groups"
+   ]
+  ],
+  "arch": [
+   {
+    "name": "Live in Your Van (Yahoo Group)",
+    "url": null,
+    "kind": "listserv",
+    "status": "deleted",
+    "note": "Created by lance5g in November 2000 and abandoned immediately after. Never formally shut down by Yahoo; it filled with adult-industry spambots and sat there as a ghost town until the 2019 purge destroyed it with everything else. The origin point of the online vandwelling community, and the single most consequential loss in this archive."
+   }
+  ]
+ },
+ {
+  "year": 1995,
+  "label": "before the website",
+  "sky": [
+   "#6e7a8a",
+   "#a2a79e",
+   "#cfcab2"
+  ],
+  "gnd": "#6e654a",
+  "cap": "Bob Wells spends his last $1,500 on a box van — and the first online RV community is already running on Usenet.",
+  "phys": [
+   "Bob Wells buys a box van for his last $1,500",
+   "A chassis cab with a box hold — he lives in it six years",
+   "The Sprinter launches in Europe"
+  ],
+  "digi": [
+   "rec.outdoors.rv-travel is the main RV newsgroup",
+   "A committee-written USENET RV FAQ posted monthly",
+   "Ralph Lindberg and Ellen Winnie index the RV web by hand"
+  ],
+  "cult": [
+   "Workamper News profiled in the national press",
+   "Typical reader: 49, a homeowner, $40,000 household income"
+  ],
+  "bb": [
+   "$1,500",
+   "BOX VAN"
+  ],
+  "props": [
+   [
+    "boxVan",
+    -112,
+    "#d8d4c6"
+   ],
+   [
+    "wells",
+    -78
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "Two unrelated 1995s. The Sprinter launched in Europe, six years before it would reach America and twenty-two before it would become the default platform for a conversion industry. And Bob Wells, after a divorce, moved into a van in Anchorage — a decade before the website, two decades before the channel.",
+   "The same year, a newspaper profile of the Workamper News founders described the readership precisely: the average RVer was 49, owned a home, and had a household income of $40,000. These were people looking for something different to do, not people who were down and out. Hold that sentence against 2008.",
+   "A correction this project had to make to itself: the digital column here is not empty. rec.outdoors.rv-travel was running as the main RV newsgroup, with a charter forbidding commercial posts, a committee-maintained technical FAQ, and a monthly hand-compiled index of online camping resources. Threads survive in the Google Groups archive. The pre-web layer of this history is older and better preserved than the Yahoo-era layer that replaced it — because Usenet was never owned by anyone who could switch it off."
+  ],
+  "src": [
+   [
+    "News for nomads — Spokesman-Review, 29 Jan 1995",
+    "https://www.spokesman.com/stories/1995/jan/29/news-for-nomads-worker-news-provides-job"
+   ],
+   [
+    "Mercedes-Benz Sprinter — Wikipedia",
+    "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+   ],
+   [
+    "Bob Wells — Wikipedia",
+    "https://en.wikipedia.org/wiki/Bob_Wells_(vandweller)"
+   ]
+  ],
+  "arch": [
+   {
+    "name": "rec.outdoors.rv-travel",
+    "url": "https://groups.google.com/g/rec.outdoors.rv-travel",
+    "kind": "usenet",
+    "status": "archived",
+    "note": "The main RV newsgroup, running from the early 1990s. The capture range below is of the Google Groups web interface, not the group: Usenet predates the archiving of it. Commercial posts forbidden by charter.",
+    "caps": 87,
+    "first": "2021-10-17",
+    "last": "2025-12-08",
+    "wb": "https://web.archive.org/web/*/https://groups.google.com/g/rec.outdoors.rv-travel"
+   },
+   {
+    "name": "The USENET RV FAQ",
+    "url": "http://www.ralphandellen.us/rv/RVFAQ.html",
+    "kind": "usenet",
+    "status": "live",
+    "note": "Committee-compiled FAQ posted monthly to alt.rv, rec.outdoors.rv-travel and rec.outdoors.camping. Mostly batteries, refrigerators and other hard technical ground.",
+    "caps": 38,
+    "first": "2004-04-30",
+    "last": "2025-06-16",
+    "wb": "https://web.archive.org/web/*/http://www.ralphandellen.us/rv/RVFAQ.html"
+   },
+   {
+    "name": "On-line Resources for Camping and RVs",
+    "url": "http://www.ralphandellen.us/rv/online.html",
+    "kind": "usenet",
+    "status": "live",
+    "note": "Ralph Lindberg and Ellen Winnie's monthly resource list — a human-maintained index of the early RV web.",
+    "caps": 42,
+    "first": "2004-04-30",
+    "last": "2024-11-09",
+    "wb": "https://web.archive.org/web/*/http://www.ralphandellen.us/rv/online.html"
+   }
+  ]
+ },
+ {
+  "year": 1993,
+  "label": "down by the river",
+  "sky": [
+   "#74808e",
+   "#a8aa9e",
+   "#d2ccb4"
+  ],
+  "gnd": "#6b6148",
+  "cap": "A sketch comedy character turns living in a vehicle into a national punchline.",
+  "phys": [],
+  "digi": [],
+  "cult": [
+   "Matt Foley debuts on Saturday Night Live, 8 May",
+   "Written by Bob Odenkirk, staged at Second City since 1990",
+   "The line detaches from the sketch and enters the language"
+  ],
+  "bb": [
+   "RIVER",
+   "ROAD"
+  ],
+  "props": [
+   [
+    "van90",
+    -112,
+    "#9a6f5e"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "On 8 May 1993 Saturday Night Live aired a sketch in which a motivational speaker, hired by anxious parents to frighten their teenagers straight, explained his own circumstances: thirty-five years old, divorced, and living in a van down by the river. Bob Odenkirk had written the character and Chris Farley had been performing him on a Second City stage since 1990. The debut is routinely named among the best segments in the show's history.",
+   "What matters for this archive is not the sketch but its afterlife. Foley delivers the line both ways inside one speech. He introduces himself with it in the first person, a confession — he is divorced and he lives in a van down by the river. Then he turns it on the teenagers as a prophecy, warning them they will wind up “eating a steady diet of government cheese” and living in a van down by the river. The confession and the threat are the same sentence. That is what gave it teeth, and it is why the phrase survived long after most people had forgotten the sketch it came from.",
+   "The timing is what gives it force. The punchline was fixed in 1993, roughly two decades before van life arrived as an aspiration with a hashtag attached. Every blog, forum, platform and influencer on the rest of this timeline was working against a joke that was already loaded and already understood. The movement never got to define vehicle dwelling from scratch; it inherited a definition and spent twenty years arguing with it."
+  ],
+  "src": [
+   [
+    "Sketch transcript, 8 May 1993 — SNL Transcripts",
+    "https://snltranscripts.jt.org/92/92smattfoley.phtml"
+   ],
+   [
+    "Season 18 quotations — Wikiquote",
+    "https://en.wikiquote.org/wiki/Saturday_Night_Live/Season_18"
+   ],
+   [
+    "Matt Foley — Wikipedia",
+    "https://en.wikipedia.org/wiki/Matt_Foley"
+   ],
+   [
+    "The 1990 Second City staging — TheWrap",
+    "https://www.thewrap.com/see-chris-farleys-van-river-sketch-3-years-made-snl-video/"
+   ]
+  ]
+ },
+ {
+  "year": 1987,
+  "label": "workamper",
+  "sky": [
+   "#7a8a9e",
+   "#b5a98a",
+   "#d6c59e"
+  ],
+  "gnd": "#7a6a47",
+  "cap": "A labour market for mobile seasonal workers exists — as a print bi-monthly, twenty-one years before Amazon.",
+  "phys": [
+   "Conversion vans: shag interiors, avocado and harvest gold",
+   "CB radio as the mobile communications layer",
+   "Ammonia absorption fridges running on propane"
+  ],
+  "digi": [],
+  "cult": [
+   "Workamper News, first issue August 1987",
+   "The term “Workamper” coined and trademarked",
+   "Fifty subscribers; 6,000 readers within five years"
+  ],
+  "bb": [
+   "WORK",
+   "CAMPER"
+  ],
+  "props": [
+   [
+    "conv80",
+    -112,
+    "#6f8a62"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "Greg Robus, a park ranger with the Army Corps of Engineers, and Debbie Robus, a teacher who published a newsletter for cross-stitchers, asked whether there could be a publication matching RVers to seasonal job openings. They spent the summer of 1987 producing the first issue in a spare bedroom in Heber Springs, Arkansas: eight pages, offset printed in brown ink on cream paper, mailed to fifty subscribers. Within five years it ran to 24 pages and 6,000 readers. They coined and trademarked the term Workamper, and sold the business in 2005.",
+   "This is the most consequential correction to any platform-first account of van life. A labour market matching mobile workers to seasonal employers already existed, in print, twenty-one years before Amazon’s CamperForce pilot and twenty-six before the first camping marketplaces. The platforms did not invent workamping. They absorbed a trade press that had been running for a generation."
+  ],
+  "src": [
+   [
+    "Workamper News history",
+    "https://workamper.com/about/workamper-news-history"
+   ],
+   [
+    "News for nomads — Spokesman-Review, 29 Jan 1995",
+    "https://www.spokesman.com/stories/1995/jan/29/news-for-nomads-worker-news-provides-job"
+   ]
+  ],
+  "arch": [
+   {
+    "name": "Workamper News",
+    "url": "https://workamper.com/about/workamper-news-history",
+    "kind": "print",
+    "status": "live",
+    "note": "Eight pages, brown ink on cream paper, fifty subscribers in August 1987. The job board that predates every platform here. The captures below begin with its website, decades into the paper run.",
+    "caps": 44,
+    "first": "2015-07-25",
+    "last": "2026-12-02",
+    "wb": "https://web.archive.org/web/*/https://workamper.com/about/workamper-news-history"
+   }
+  ]
+ },
+ {
+  "year": 1984,
+  "label": "the big tent",
+  "sky": [
+   "#5a93b2",
+   "#9ec0c4",
+   "#dcd8bc"
+  ],
+  "gnd": "#85744a",
+  "cap": "Boondocking gets its legal clock and its annual capital in the same eighteen months.",
+  "phys": [
+   "BLM 14-day camping limit published in the Federal Register, Oct 1983",
+   "Codified at 43 CFR 8364.1; move 25 miles to reset",
+   "Quartzsite’s free desert camping becomes a known resource"
+  ],
+  "digi": [],
+  "cult": [
+   "Inaugural Quartzsite RV show, January 1984 — 60 exhibitors",
+   "Snowbird migration acquires a fixed annual destination"
+  ],
+  "bb": [
+   "BIG",
+   "TENT"
+  ],
+  "props": [
+   [
+    "truckCamper",
+    -112,
+    "#d8d4c4"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "Two pieces of infrastructure, one legal and one social, arrive together. The 14-day camping limit that governs dispersed camping on federal land was published in the Federal Register on 26 October 1983 and sits today at 43 CFR 8364.1, which gives field offices authority to set local stay limits. The common shorthand — fourteen days, a 28-day window, move 25 miles — is a long-standing land-management default rather than an act of Congress, and it varies office by office. It is also the single rule that shapes how every nomad on this timeline moves.",
+   "Three months later, in January 1984, the inaugural Quartzsite RV show opened with sixty exhibitors and a small tent, on the strength of the fact that most people in Quartzsite were already RVers. It moved to a 20-acre site south of I-10 in 1997. The free BLM desert around it is why the Rubber Tramp Rendezvous lands there twenty-seven years later.",
+   "One source dates the first Big Tent to 1983 rather than 1984; the show billed itself as the 42nd in 2025, which supports 1984."
+  ],
+  "src": [
+   [
+    "The 14-day rule and 43 CFR 8364.1 — Boondocker Bulletin",
+    "https://www.boondockerbulletin.com/guides/14-day-rule/"
+   ],
+   [
+    "BLM camping limit, Federal Register notice (1995 reference)",
+    "https://www.govinfo.gov/content/pkg/FR-1995-07-20/pdf/95-17840.pdf"
+   ],
+   [
+    "Inaugural Quartzsite RV show — Good Sam",
+    "https://blog.goodsam.com/?p=24241"
+   ],
+   [
+    "Quartzsite RV show turns 42 — RV Trader",
+    "https://www.rvtrader.com/blog/2025/02/03/quartzsite-rv-show-turns-42-sees-reduced-numbers/"
+   ]
+  ],
+  "arch": [
+   {
+    "name": "VanMeer's Guide to Free Campgrounds",
+    "url": "https://archive.org/details/donwrightsguidet0000wrig_s5l3",
+    "kind": "print",
+    "status": "archived",
+    "note": "c.1984, later revised as Don Wright's Guide. By 2011 the 14th edition listed over 14,000 free and low-cost campgrounds. The print ancestor of freecampsites.net.",
+    "caps": 0
+   }
+  ]
+ },
+ {
+  "year": 1978,
+  "label": "the club",
+  "sky": [
+   "#4a8fb2",
+   "#8fbcc4",
+   "#d6dcc0"
+  ],
+  "gnd": "#88784c",
+  "cap": "Full-timers organise the thing platforms will later sell back to them: address, community, advice.",
+  "phys": [
+   "Mail forwarding as address infrastructure for the homeless-by-choice",
+   "Co-op parks owned by the membership"
+  ],
+  "digi": [],
+  "cult": [
+   "Escapees RV Club founded 4 July by Joe and Kay Peterson",
+   "First newsletter 15 August: five pages, hand-cranked, 164 members",
+   "First Escapade gathering, February 1979"
+  ],
+  "bb": [
+   "SKP",
+   "CLUB"
+  ],
+  "props": [
+   [
+    "conv70",
+    -112,
+    "#c87a3a"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "Joe and Kay Peterson, travelling full-time with their children, founded a club to stay in touch with others doing the same. The first newsletter — 15 August 1978 — ran five pages, was hand-cranked on a portable printer, and went to 164 members. The first Escapade gathering followed in February 1979, a headquarters at Livingston, Texas in 1984, then mail forwarding, co-op parks, and the SKP shorthand coined by two charter members.",
+   "Read against the platforms that come thirty-five years later, this is the same function — spot-finding, mail, community, advice — delivered as a mutual-aid association owned by its members. Its absorption into a subscription business in the 2020s is the clean bookend, and the single clearest illustration of what platformization does to an existing social form."
+  ],
+  "src": [
+   [
+    "Escapees RV Club history",
+    "https://escapees.com/pages/history"
+   ],
+   [
+    "Roots of Escapees RV Club",
+    "https://escapees.com/?p=24625"
+   ]
+  ],
+  "arch": [
+   {
+    "name": "Day's End Directory",
+    "url": "https://daysenddirectory.com/",
+    "kind": "directory",
+    "status": "live",
+    "note": "Members-only boondocking list built from Escapees' own submissions and verified by members. A crowdsourced spot database thirty-five years before the apps.",
+    "caps": 113,
+    "first": "2010-12-17",
+    "last": "2026-08-09",
+    "wb": "https://web.archive.org/web/*/https://daysenddirectory.com/"
+   }
+  ]
+ },
+ {
+  "year": 1976,
+  "label": "the land",
+  "sky": [
+   "#3f85ad",
+   "#7fb0bf",
+   "#cfdcc6"
+  ],
+  "gnd": "#8a7a4e",
+  "cap": "Congress gives the BLM a multiple-use mandate — the legal ground every boondocker stands on.",
+  "phys": [
+   "Federal Land Policy and Management Act",
+   "BLM’s 245 million acres formally retained for multiple use",
+   "The legal basis for free dispersed camping at scale"
+  ],
+  "digi": [],
+  "cult": [
+   "Public land becomes a usable resource rather than leftover"
+  ],
+  "bb": [
+   "PUBLIC",
+   "LAND"
+  ],
+  "props": [
+   [
+    "conv70",
+    -112,
+    "#6a7f9c"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "FLPMA formally established a multiple-use mandate for Bureau of Land Management holdings, which until then had been treated as secondary to the National Forests. It is the least visible and most load-bearing entry on this timeline: roughly a tenth of the land in the United States, retained in federal ownership and open, under local rules, to dispersed camping at no cost.",
+   "Nothing in the van life story works without it. The Rubber Tramp Rendezvous, the Quartzsite winter city, the whole economy of free spots that iOverlander and Campendium later indexed and sold access to — all of it sits on this statute and the stay limits written under it. A socio-technical history that counts apps and batteries but not land law is missing the substrate."
+  ],
+  "src": [
+   [
+    "FLPMA and dispersed camping — legal overview",
+    "https://uslawexplained.com/dispersed_camping"
+   ],
+   [
+    "The 14-day rule — Boondocker Bulletin",
+    "https://www.boondockerbulletin.com/guides/14-day-rule/"
+   ]
+  ]
+ },
+ {
+  "year": 1969,
+  "label": "loners on wheels",
+  "sky": [
+   "#2f7fa8",
+   "#6fb2c4",
+   "#cfe0d2"
+  ],
+  "gnd": "#8a7a4e",
+  "cap": "The earliest organised node here: nine people, a club, and a rule against matchmaking.",
+  "phys": [
+   "Westfalia adds the pop top (1965)",
+   "Iceboxes and Coleman lanterns; no electrical system to speak of"
+  ],
+  "digi": [],
+  "cult": [
+   "Loners on Wheels founded by Edith Lane, nine charter members",
+   "The VW bus becomes a counterculture signifier",
+   "Paper chapter directories as membership infrastructure"
+  ],
+  "bb": [
+   "FREE",
+   "PARKING"
+  ],
+  "props": [
+   [
+    "vwBay",
+    -112,
+    "#d8c89a"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "Edith Lane founded a national club for single RV travellers with nine charter members. It grew past five thousand across the United States and Canada, developed three RV parks aimed at single RVers, and Lane served fifteen years as president, secretary and treasurer at once; she was inducted into the RV/MH Hall of Fame in 2012. The club has always insisted, in its own words, that it is not a matchmaking or dating service.",
+   "Nine years earlier than Escapees, and the earliest organised node on this timeline. It sets a pattern that repeats: a general mobile-living community spawning a sub-community organised around travelling alone and the particular exposures of doing so. The Women’s Rubber Tramp Rendezvous does the same thing half a century later.",
+   "These years also give the Volkswagen bus its second meaning. Designed in 1950 as a cheap commercial box, it is a counterculture signifier by the mid-1960s and the hippie van by the end of them — a meaning acquired fifteen years after the engineering, and then available for every later movement to borrow, including one built on brand partnerships."
+  ],
+  "src": [
+   [
+    "Edith Lane, Loners on Wheels — RV/MH Hall of Fame",
+    "https://www.rvmhhalloffame.org/company/loners-on-wheels"
+   ],
+   [
+    "Volkswagen Type 2 — Wikipedia",
+    "https://en.wikipedia.org/wiki/Volkswagen_Type_2"
+   ],
+   [
+    "Volkswagen Westfalia Camper — Wikipedia",
+    "https://en.wikipedia.org/wiki/Volkswagen_Westfalia_Camper"
+   ]
+  ]
+ },
+ {
+  "year": 1961,
+  "label": "the conversion trade",
+  "sky": [
+   "#4a86a8",
+   "#8ab4bc",
+   "#d8d4b2"
+  ],
+  "gnd": "#8a7a52",
+  "cap": "An American industry forms around turning work vans into homes.",
+  "phys": [
+   "Sportsmobile founded in El Paso as Sportswagons",
+   "Volkswagen of America contracts them to install kits",
+   "A Ford kit contract follows the next year"
+  ],
+  "digi": [],
+  "cult": [
+   "Conversion becomes a trade with customers, not a one-off"
+  ],
+  "bb": [
+   "SPORTS",
+   "WAGON"
+  ],
+  "props": [
+   [
+    "econoline",
+    -112,
+    "#b9b5a6"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "Curtis and Charles Borskey founded the company in El Paso in 1961 under the name Sportswagons. Its first successful conversion was on a Volkswagen, after which Volkswagen of America contracted them to install kits; a Ford contract followed. The firm moved to Indiana in 1964, added a Texas operation in 1984 and a western one around 1989–90. It claims, plausibly, to be the oldest van conversion company in the United States.",
+   "Their own period descriptions are good social history in miniature: early conversions with the engine between the cab seats, underpowered and noisy, air conditioning by opening the windows; avocado green and harvest gold in the 1970s; the first pop-top that could be raised from inside."
+  ],
+  "src": [
+   [
+    "Sportsmobile, our earlier years",
+    "https://legacy.sportsmobile.com/our-earlier-years/"
+   ],
+   [
+    "Sportsmobile — Wikipedia",
+    "https://en.wikipedia.org/wiki/Sportsmobile"
+   ]
+  ]
+ },
+ {
+  "year": 1956,
+  "label": "the road",
+  "sky": [
+   "#5a8aa8",
+   "#9ab8bc",
+   "#dcd6b8"
+  ],
+  "gnd": "#8a7a58",
+  "cap": "41,000 miles of interstate are authorised — the substrate under everything that follows.",
+  "phys": [
+   "Federal-Aid Highway Act signed 29 June",
+   "41,000 miles authorised; largest US public works project to date",
+   "Funded by a dedicated Highway Trust Fund"
+  ],
+  "digi": [],
+  "cult": [
+   "Long-distance road travel becomes ordinary rather than expeditionary"
+  ],
+  "bb": [
+   "41000",
+   "MILES"
+  ],
+  "props": [
+   [
+    "teardrop",
+    -112,
+    "#c0bcae"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "President Eisenhower signed the Federal-Aid Highway Act on 29 June 1956, authorising 41,000 miles of interstate highway — the largest public works project in United States history at the time — paid for through a dedicated Highway Trust Fund fed by fuel taxes.",
+   "It belongs on a van life timeline for the same reason FLPMA does. Living in a vehicle at continental scale requires somewhere to drive, cheaply, in any season, without planning a route around gravel. Every later entry here — the snowbird migration to Quartzsite, the seasonal labour circuit, the Instagram road trip — assumes this network already exists and costs nothing at the point of use."
+  ],
+  "src": [
+   [
+    "National Interstate and Defense Highways Act (1956) — National Archives",
+    "https://www.archives.gov/milestone-documents/national-interstate-and-defense-highways-act"
+   ],
+   [
+    "Federal-Aid Highway Act of 1956 — FHWA",
+    "https://highways.dot.gov/highway-history/interstate-system/50th-anniversary/interstate-frequently-asked-questions"
+   ]
+  ]
+ },
+ {
+  "year": 1954,
+  "label": "the ten-wide",
+  "sky": [
+   "#5f87a6",
+   "#9cb6bc",
+   "#e0dcc0"
+  ],
+  "gnd": "#8a7f60",
+  "cap": "A trailer too wide to tow legally gets a new name, and mobility separates from cheap housing for the next fifty years.",
+  "phys": [
+   "Elmer Frey of Marshfield Homes builds a unit ten feet wide",
+   "Too wide for an ordinary car and most state road limits — delivered once, then parked",
+   "Wheels removed after delivery or hidden behind skirting"
+  ],
+  "digi": [
+   "Trailer Park Management becomes Mobile Home Park Management, 1952",
+   "The Trailer Coach Manufacturing Association becomes the Mobile Home Manufacturing Association, 1953"
+  ],
+  "cult": [
+   "Frey insists on “mobile home” because “trailer” meant something a car could tow",
+   "The industry splits into travel trailers and mobile homes",
+   "The wheels stay on and the moving stops"
+  ],
+  "props": [
+   [
+    "tenWide",
+    -112
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "bb": [
+   "TEN",
+   "WIDE"
+  ],
+  "long": [
+   "This is the hinge, and it turns on a dimension. Through the 1940s a house trailer was eight feet wide or less, because that was what an ordinary car could pull and what most states would permit on the road. Elmer Frey, of Marshfield Homes in Wisconsin, built one ten feet wide. The story told in the trade is that a customer asked him to put a chassis and wheels under a ten-by-fifty shack and Frey explained that no permit for such a thing existed — and then built it anyway.",
+   "Frey understood exactly what he had made and argued about what to call it. The word “trailer” described something you could hitch to a car; the ten-wide was not that. He pushed the term “mobile home” instead, and the trade followed: Trailer Park Management had already become Mobile Home Park Management in 1952, and the Trailer Coach Manufacturing Association became the Mobile Home Manufacturing Association in 1953. Within about five years the ten-wide was the market.",
+   "The result is one of the cleaner ironies in American housing. A product named for mobility is the moment mobility ends. The ten-wide was towed to a site once, by a specialist with permits, and then stayed; wheels were pulled off or concealed behind skirting and landscaping, and the trailer park became a place you lived rather than a place you stopped. The industry formally separated into travel trailers and mobile homes, and the two lines did not rejoin.",
+   "Everything after this point in the archive descends from the travel-trailer branch, and then leaves it. Vans matter precisely because they are the thing the mobile home stopped being: cheap shelter that can still be driven away in the morning. This is where the prehistory ends and the vehicle, rather than the dwelling, becomes the subject.",
+   "A note on the date. Sources put the ten-wide at 1954, 1955 or 1956 — the invention, the Marshfield production model and the term's general adoption are three different events, and secondary accounts collapse them. 1954 is used here for the build, with the understanding that the change took the rest of the decade to complete."
+  ],
+  "src": [
+   [
+    "Los Angeles Citywide Historic Context: Trailer Parks and Mobile Home Parks, 1920–1969",
+    "https://planning.lacity.gov/odocument/4960e8aa-327c-44ab-be58-ed0c67ed916b/Trailer%20Parks%20and%20Mobile%20Home%20Parks,%201920-1969.pdf"
+   ],
+   [
+    "Vermont Mobile Homes and Parks, historic context (VTrans, 2023)",
+    "https://legislature.vermont.gov/Documents/2024/WorkGroups/MobileTF/Reports%20and%20Resources/W~Vermont%20Agency%20of%20Transportation~2023%20VTrans%20Mobile%20Homes%20and%20Parks%20Draft%20MPDF~11-29-2023.pdf"
+   ],
+   [
+    "Rise and Fall of the Manufactured Home",
+    "https://www.construction-physics.com/p/the-rise-and-fall-of-the-mobile-home"
+   ],
+   [
+    "Home Sweet Mobile Home Park: a historic context",
+    "https://dahp.wa.gov/sites/default/files/HomeSweetMobileHome_Study_lawrence_parker_c_201408_mhp.pdf"
+   ]
+  ],
+  "arch": []
+ },
+ {
+  "year": 1951,
+  "label": "the camping box",
+  "sky": [
+   "#6b5a4e",
+   "#9e8a70",
+   "#cfbfa3"
+  ],
+  "gnd": "#8a7558",
+  "cap": "A removable camping module in a German panel van, built for one customer.",
+  "phys": [
+   "Westfalia Camping Box: a module, not a built vehicle",
+   "~1,000 units sold between 1951 and August 1958",
+   "Volkswagen Type 2 introduced the year before"
+  ],
+  "digi": [],
+  "cult": [
+   "A one-off commission, then a motor show, then a product",
+   "American servicemen ship conversions home through the 1950s"
+  ],
+  "bb": [
+   "CAMPING",
+   "BOX"
+  ],
+  "props": [
+   [
+    "vwSplit",
+    -112,
+    "#9c4038"
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "long": [
+   "Westfalia-Werke, a coachbuilder in business since the 1840s, converted a Volkswagen Type 2 in 1951 — by most accounts a one-off commission for a British army officer stationed in Germany who wanted to live in his transport. A Frankfurt motor show showing followed in 1952, then a limited run, then the Camping Box: roughly 1,000 units sold between 1951 and August 1958, after which the numbered SO models begin.",
+   "Note the form. It is a removable module, not a built vehicle — the same logic as the kits Sportsmobile would install in American vans a decade later, and as the modular build kits sold today. The pop top arrives in 1965; by the early 1970s Westfalia is producing as many as 30,000 Type 2 campers a year, and the line runs until 2003.",
+   "This is the current floor of the timeline, and it is a convenience rather than an argument. Depression-era migrant mobility, auto-camping and the tin-can tourists, rail-riding and the coinage of “rubber tramp” itself all sit below it, untraced."
+  ],
+  "src": [
+   [
+    "Volkswagen Westfalia Camper — Wikipedia",
+    "https://en.wikipedia.org/wiki/Volkswagen_Westfalia_Camper"
+   ],
+   [
+    "Volkswagen Type 2 — Wikipedia",
+    "https://en.wikipedia.org/wiki/Volkswagen_Type_2"
+   ]
+  ]
+ },
+ {
+  "year": 1936,
+  "label": "the first escape",
+  "sky": [
+   "#7a6a52",
+   "#a89470",
+   "#d8c9a8"
+  ],
+  "gnd": "#8a7850",
+  "cap": "House trailers go into mass production in the Depression, and a financial oracle predicts half the country will live on wheels.",
+  "phys": [
+   "Arthur Sherman's Covered Wagon is the largest builder, roughly 1,000 trailers a month",
+   "Factory production replaces the homemade plywood box on a used chassis",
+   "An estimated 250,000 trailers already on US highways; demand has trebled yearly since 1933"
+  ],
+  "digi": [
+   "No network layer — the trailer press is the network",
+   "Popular Mechanics, Fortune and Woodall's carry the technique between strangers"
+  ],
+  "cult": [
+   "Roger Babson predicts half the US will live in trailers within twenty years",
+   "Automotive Industries, 1936: go anywhere, stop anywhere, escape taxes and rent",
+   "Critics split between liberty-loving pioneers and social disintegration"
+  ],
+  "props": [
+   [
+    "trailerRig",
+    -112
+   ],
+   [
+    "bb",
+    126
+   ]
+  ],
+  "bb": [
+   "ESCAPE",
+   "TAXES"
+  ],
+  "long": [
+   "Everything in this archive has a precedent here. In the middle of the Great Depression, with housing starts collapsed and millions of people dispossessed, the house trailer went into mass production for the first time. Hobbyists had been building them on used chassis for years — by some estimates three-quarters of trailers on the road in the mid-1930s were homemade — but from 1933 demand trebled annually, and by 1936 Arthur Sherman's Covered Wagon company was turning out around a thousand a month and trailer manufacturing was briefly the fastest-growing industry in the country.",
+   "The reasoning was the same one Bob Wells would put on a website seventy years later: the largest fixed cost in an ordinary life is shelter, and a vehicle removes it. An Automotive Industries writer in November 1936 put the appeal in terms that have not needed updating — go anywhere, stop anywhere, escape taxes and rent. Roger Babson, who had called the 1929 crash and was listened to accordingly, announced in January 1936 that within twenty years more than half the population of the United States would be living in automobile trailers.",
+   "He was wrong, but not in the way he is usually mocked for. By the end of the 1940s there were roughly half a million trailer coaches in the United States housing more than a million and a half people, and between eighty and ninety per cent of them were occupied as residences rather than for travel. In 1949, by one industry count, 94.5 per cent of trailers sold went to people who intended to live in them. The trailer did become housing for a large number of Americans. What it stopped doing was moving — and that is the fork this archive follows in 1954.",
+   "This is prehistory, and it is included only as far as it bears on vans. The thread worth holding is not the vehicle, which diverges, but the argument: that when the deal on offer stops working, some people respond by reducing their exposure to it rather than waiting for it to be repaired. Bruder makes the parallel explicitly, and it is the reason this timeline starts in a decade with no vans in it at all."
+  ],
+  "src": [
+   [
+    "TIME, “Transport: Nation of Nomads?”, June 1936",
+    "https://time.com/archive/6755569/transport-nation-of-nomads/"
+   ],
+   [
+    "Rise and Fall of the Manufactured Home",
+    "https://www.construction-physics.com/p/the-rise-and-fall-of-the-mobile-home"
+   ],
+   [
+    "American Planning Association, PAS Report 12 (1949)",
+    "https://www.planning.org/pas/reports/report12.htm"
+   ],
+   [
+    "Encyclopedia.com, “Manufactured Homes”",
+    "https://www.encyclopedia.com/media/encyclopedias-almanacs-transcripts-and-maps/manufactured-homes"
+   ],
+   [
+    "Jessica Bruder, Nomadland (W. W. Norton, 2017), ch. 4",
+    null
+   ],
+   [
+    "David A. Thornburg, Galloping Bungalows: The Rise and Demise of the American House Trailer (Archon Books, 1991)",
+    null
+   ],
+   [
+    "Philip H. Smith, “House Trailers — Where Do They Go From Here?”, Automotive Industries, 14 Nov 1936, p. 680",
+    null
+   ],
+   [
+    "“Two Hundred Thousand Trailers”, Fortune, March 1937, p. 220",
+    null
+   ],
+   [
+    "Konrad Bercovici, “Gypsy in a Trailer”, Harper's Magazine, May 1937, p. 621",
+    null
+   ]
+  ],
+  "arch": [
+   {
+    "name": "Galloping Bungalows",
+    "url": null,
+    "kind": "print",
+    "status": "archived",
+    "note": "David A. Thornburg's history of the 1930s trailerites, published 1991. His parents lived fifteen years in a house trailer. Bruder's main secondary source for this period, and still the fullest account."
+   },
+   {
+    "name": "Woodall's Trailer Travel",
+    "url": null,
+    "kind": "print",
+    "status": "archived",
+    "note": "Trade monthly that carried Babson's “We'll Soon Be Living On Wheels” in February 1936. The pre-digital version of the forum: technique and route knowledge circulating between strangers on paper."
+   }
+  ]
+ }
+]
